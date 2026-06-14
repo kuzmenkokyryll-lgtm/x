@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Моя особиста сторінка</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<button class="theme-btn" onclick="toggleTheme()">
+🌙
+</button>
+
+<div class="container">
+
+<section class="hero card">
+
+<img src="avatar.jpg" class="avatar">
+
+<div>
+<h1>Кузьменко Кирило</h1>
+
+<p class="subtitle">
+Студент • Web Developer • Creative Thinker
+</p>
+
+<p>📧 kuzmenkokyryll@gmail.com</p>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>✨ Три слова про мене</h2>
+
+<div class="tags">
+<span>Креативний</span>
+<span>Відповідальний</span>
+<span>Амбітний</span>
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>📚 Предмети минулого семестру</h2>
+
+<table>
+
+<tr>
+<th>Предмет</th>
+<th>Викладач</th>
+<th>Оцінка</th>
+</tr>
+
+<tr>
+<td>Математична логіка, теорія алгоритмів та структури даних</td>
+<td>Татарінова О.А.</td>
+<td>85</td>
+</tr>
+
+<tr>
+<td>Організація баз даних</td>
+<td>Мартиненко Г.Ю.</td>
+<td>85</td>
+</tr>
+
+<tr>
+<td>Програмування GUI</td>
+<td>Дашкевич А.О.</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td>Програмування комп'ютерної графіки</td>
+<td>Марусенко О.М. </td>
+<td>60</td>
+</tr>
+
+<tr>
+<td>Технології програмування</td>
+<td>Шаповалова М.І. </td>
+<td>61</td>
+</tr>
+
+<tr>
+<td>Іноземна мова</td>
+<td>Нетецька Т.М. </td>
+<td>90</td>
+</tr>
+
+<tr>
+<td>ОКСВУ 1</td>
+<td>Азаренкова Л.Л.</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td>Правознавство</td>
+<td>Кузьменко О.В. </td>
+<td>90</td>
+</tr>
+</table>
+
+</section>
+
+<section class="card">
+
+<h2>🎬 Улюблені фільми</h2>
+
+<div class="movies">
+
+<a href="https://www.imdb.com/title/tt0816692/" target="_blank" class="movie">
+Interstellar
+</a>
+
+<a href="https://www.imdb.com/title/tt0133093/" target="_blank" class="movie">
+The Matrix
+</a>
+
+<a href="https://www.imdb.com/title/tt1375666/" target="_blank" class="movie">
+Inception
+</a>
+
+<a href="https://www.imdb.com/title/tt0903747/" target="_blank" class="movie">
+Breaking Bad
+</a>
+
+<a href="https://www.imdb.com/title/tt0944947/" target="_blank" class="movie">
+Game of Thrones
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>😊 Мої настрої</h2>
+
+<div class="moods">
+
+<div>
+<img src="happy.jpg">
+<p>Щасливий</p>
+</div>
+
+<div>
+<img src="sad.jpg">
+<p>Сумний</p>
+</div>
+
+<div>
+<img src="current.jpg">
+<p>Зараз</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="card quote">
+
+<h2>💡 Улюблена цитата</h2>
+
+<blockquote>
+Stay hungry. Stay foolish.
+</blockquote>
+
+<p>— Steve Jobs</p>
+
+</section>
+
+<section class="card">
+
+<h2>🌍 Моє місто</h2>
+
+<p>
+Тут напишіть цікаву інформацію про ваше місто.
+</p>
+
+<iframe
+src="https://maps.google.com/maps?q=Kyiv&t=&z=12&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<section class="card">
+
+<h2>📸 Галерея міста</h2>
+
+<div class="slider">
+
+<button onclick="prevSlide()">❮</button>
+
+<img id="slide" src="city1.jpg">
+
+<button onclick="nextSlide()">❯</button>
+
+</div>
+
+</section>
+
+<section class="card center">
+
+<h2>🚀 Улюблений проєкт</h2>
+
+<a href="project.html" class="project-btn">
+Перейти до проєкту
+</a>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
